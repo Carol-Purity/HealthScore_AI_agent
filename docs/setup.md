@@ -1,5 +1,9 @@
 # Setup
 
+> **Deploying to a new Dataverse environment?** Start with the [Fresh environment deployment guide](fresh-tenant-deployment.md). This page covers local development and the core Function App deployment steps.
+
+# Setup
+
 ## Prerequisites
 
 - .NET 8 SDK and [Azure Functions Core Tools v4](https://learn.microsoft.com/azure/azure-functions/functions-run-local)
