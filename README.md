@@ -89,7 +89,7 @@ The backend requires a Dataverse application user and an Azure OpenAI deployment
 
 ## Deployment status and scope
 
-This repository currently contains the Functions source, web resources, Copilot Studio source assets and documentation. It does **not** currently contain a ready-to-import Dataverse solution package or the PCF condition-builder source project. Those components must be supplied/imported separately before a fresh environment can be considered fully installed. The documented Function and web-resource steps do not replace that prerequisite.
+This repository contains the Azure Functions source, Dynamics web-resource source, Copilot Studio agent instructions/skill, custom connector definition, sample payload and technical documentation. It does **not** currently contain a ready-to-import Dataverse solution ZIP, the PCF condition-builder project/package, or an exported Copilot Studio solution. Those are separate deployment dependencies: obtain and version the matching assets before treating a fresh environment as fully installed. The repository's source files and deployment guides do not replace those platform solution packages.
 
 The current deployment instructions are manual. GitHub Actions validates the .NET build, JavaScript syntax and connector JSON; it does not deploy to Azure or Dataverse.
 
@@ -100,11 +100,13 @@ The current deployment instructions are manual. GitHub Actions validates the .NE
 - [Dataverse data model](docs/data-model.md)
 - [Scoring engine](docs/scoring-engine.md)
 - [Local setup and deployment](docs/setup.md)
+- [Production deployment and release guidance](docs/production-deployment.md)
+- [Troubleshooting](docs/troubleshooting.md)
 - [Copilot Studio agent](docs/copilot-agent.md)
 
 ## Roadmap
 
-- [ ] Provide a versioned Dataverse solution package and PCF source/build artefacts.
+- [ ] Provide versioned Dataverse solution and PCF build artefacts.
 - [ ] Automate Azure Function deployment with environment-specific configuration.
 - [ ] Add repeatable Dataverse web-resource/solution deployment.
 - [ ] Add scheduled batch scoring for active profiles.
