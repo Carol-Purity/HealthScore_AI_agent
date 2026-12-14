@@ -237,6 +237,11 @@ The GitHub Actions workflow currently performs build and source validation only:
 
 It does not deploy the Function App, import a Dataverse solution, upload web resources, configure Azure settings or publish the Copilot agent. Those are manual deployment steps in the current repository.
 
+## Further reading
+
+- [Production deployment and release guidance](production-deployment.md)
+- [Troubleshooting](troubleshooting.md)
+
 ## Related documentation
 
 - [Architecture](architecture.md)
